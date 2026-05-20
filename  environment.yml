@@ -1,0 +1,36 @@
+name: hw2-unet
+
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pip
+
+  # PyTorch with CUDA support
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.4
+
+  # Basic scientific computing
+  - numpy
+  - pandas
+  - pillow
+  - matplotlib
+  - scikit-learn
+  - tqdm
+
+  # Image processing
+  - opencv
+
+  # Optional but useful
+  - pyyaml
+  - ipykernel
+
+  # pip packages
+  - pip:
+      - wandb
